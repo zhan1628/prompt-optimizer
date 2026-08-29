@@ -179,3 +179,9 @@ storybook-static
 
 prompt-optimizer-datas
 prompt-optimizer-data
+
+# ==========================================
+# Python (vendored skills, e.g. .claude/skills/last30days)
+# ==========================================
+__pycache__/
+*.pyc
