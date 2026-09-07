@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>江铃汽车泊车法规小助手</title>
+  <link rel="icon" href="./logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <img src="./logo.svg" class="brand-logo" alt="江铃汽车" />
+        <div class="brand-text">
+          <div class="brand-title">江铃汽车</div>
+          <div class="brand-subtitle">泊车法规小助手</div>
+        </div>
+      </div>
+
+      <button class="new-chat-btn" id="newChatBtn">
+        <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        新对话
+      </button>
+
+      <div class="history-label">历史对话</div>
+      <div class="history-list" id="historyList"></div>
+
+      <div class="sidebar-footer">
+        <div class="jv-note">江铃汽车 · JMC－Ford 合作伙伴</div>
+      </div>
+    </aside>
+
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="切换侧边栏">
+      <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+
+    <!-- Main -->
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <img src="./logo.svg" class="topbar-logo" alt="" />
+          <span>江铃汽车泊车法规小助手</span>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn" id="clearBtn" title="清空当前对话">清空</button>
+        </div>
+      </header>
+
+      <div class="chat-scroll" id="chatScroll">
+        <!-- Welcome screen -->
+        <section class="welcome" id="welcome">
+          <img src="./logo.svg" class="welcome-logo" alt="江铃汽车" />
+          <h1>江铃汽车泊车法规小助手</h1>
+          <p class="welcome-desc">基于江铃汽车法规知识库，为您解答厂区、园区及公共泊车相关的法规与标准问题。</p>
+          <div class="suggestions">
+            <button class="suggestion-card" data-q="工厂厂区机动车停车位配建标准是什么？">
+              <span class="s-title">停车位配建标准</span>
+              <span class="s-desc">工厂厂区机动车停车位配建标准是什么？</span>
+            </button>
+            <button class="suggestion-card" data-q="地下停车库的限高和消防通道要求有哪些？">
+              <span class="s-title">地下车库要求</span>
+              <span class="s-desc">地下停车库的限高和消防通道要求有哪些？</span>
+            </button>
+            <button class="suggestion-card" data-q="新能源汽车充电车位的配建比例是多少？">
+              <span class="s-title">新能源充电车位</span>
+              <span class="s-desc">新能源汽车充电车位的配建比例是多少？</span>
+            </button>
+            <button class="suggestion-card" data-q="无障碍停车位的设置规范是什么？">
+              <span class="s-title">无障碍车位规范</span>
+              <span class="s-desc">无障碍停车位的设置规范是什么？</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Messages -->
+        <div class="messages" id="messages"></div>
+      </div>
+
+      <div class="composer-wrap">
+        <div class="composer">
+          <textarea id="input" placeholder="请输入泊车法规相关问题…" rows="1"></textarea>
+          <button id="sendBtn" class="send-btn" title="发送" disabled>
+            <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+          </button>
+        </div>
+        <div class="disclaimer">内容由 AI 生成，仅供参考，具体请以官方法规文件为准。</div>
+      </div>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
